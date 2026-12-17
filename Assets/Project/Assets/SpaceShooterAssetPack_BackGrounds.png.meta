@@ -64,7 +64,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -104,7 +104,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -146,11 +146,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 256
-        width: 129
-        height: 257
+        y: 257
+        width: 128
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -167,12 +167,12 @@ TextureImporter:
       name: SpaceShooterAssetPack_BackGrounds_1
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 160
-        height: 257
+        x: 129
+        y: 257
+        width: 128
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -189,19 +189,19 @@ TextureImporter:
       name: SpaceShooterAssetPack_BackGrounds_2
       rect:
         serializedVersion: 2
-        x: 128
-        y: 152
-        width: 130
-        height: 361
+        x: 258
+        y: 257
+        width: 128
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e1788ef7bcd753e20800000000000000
+      spriteID: eab4347536738674ab5d8b3e520bc83a
       internalID: 3329705812488128286
       vertices: []
       indices: 
@@ -211,19 +211,19 @@ TextureImporter:
       name: SpaceShooterAssetPack_BackGrounds_3
       rect:
         serializedVersion: 2
-        x: 153
-        y: 49
-        width: 7
-        height: 7
+        x: 0
+        y: 0
+        width: 128
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3630f3386b3439b90800000000000000
+      spriteID: bf84ae646295d9545b32f173d979e096
       internalID: -7236365725089201309
       vertices: []
       indices: 
@@ -233,19 +233,19 @@ TextureImporter:
       name: SpaceShooterAssetPack_BackGrounds_4
       rect:
         serializedVersion: 2
-        x: 160
-        y: 134
-        width: 7
-        height: 7
+        x: 128
+        y: 0
+        width: 128
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ea1a0fffd95397c20800000000000000
+      spriteID: 50d8bdd52f990064cbeadcdb999ab30a
       internalID: 3204651562570916270
       vertices: []
       indices: 
@@ -255,108 +255,20 @@ TextureImporter:
       name: SpaceShooterAssetPack_BackGrounds_5
       rect:
         serializedVersion: 2
-        x: 169
-        y: 6
-        width: 7
-        height: 7
+        x: 256
+        y: 0
+        width: 128
+        height: 256
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9eb3fd8998dbff060800000000000000
+      spriteID: 2dd0c26636400e84e97837124b9fb83f
       internalID: 6989513545375235049
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: SpaceShooterAssetPack_BackGrounds_6
-      rect:
-        serializedVersion: 2
-        x: 175
-        y: 244
-        width: 7
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3bb52cfd9c1bdd520800000000000000
-      internalID: 2728532429856988083
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: SpaceShooterAssetPack_BackGrounds_7
-      rect:
-        serializedVersion: 2
-        x: 190
-        y: 93
-        width: 31
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cb55de848dcb4d7c0800000000000000
-      internalID: -4047402527976761924
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: SpaceShooterAssetPack_BackGrounds_8
-      rect:
-        serializedVersion: 2
-        x: 215
-        y: 5
-        width: 171
-        height: 508
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 84c4f71f1d28cedc0800000000000000
-      internalID: -3608365363219182520
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: SpaceShooterAssetPack_BackGrounds_9
-      rect:
-        serializedVersion: 2
-        x: 228
-        y: 144
-        width: 7
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7e735624508af4f60800000000000000
-      internalID: 8020814201912375271
       vertices: []
       indices: 
       edges: []
@@ -365,7 +277,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: b7c25e6a89e09c446821bfae0f0b76a8
     internalID: 0
     vertices: []
     indices: 
@@ -373,7 +285,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":128.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       SpaceShooterAssetPack_BackGrounds_0: -3492764116552408068
       SpaceShooterAssetPack_BackGrounds_1: 2082466715398839170
@@ -381,10 +295,6 @@ TextureImporter:
       SpaceShooterAssetPack_BackGrounds_3: -7236365725089201309
       SpaceShooterAssetPack_BackGrounds_4: 3204651562570916270
       SpaceShooterAssetPack_BackGrounds_5: 6989513545375235049
-      SpaceShooterAssetPack_BackGrounds_6: 2728532429856988083
-      SpaceShooterAssetPack_BackGrounds_7: -4047402527976761924
-      SpaceShooterAssetPack_BackGrounds_8: -3608365363219182520
-      SpaceShooterAssetPack_BackGrounds_9: 8020814201912375271
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
