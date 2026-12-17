@@ -21,13 +21,7 @@ public class PlayerInputs : MonoBehaviour
         inputVector = context.ReadValue<Vector2>();
     }
 
-
-    void Update()
-    {
-        print(inputVector);
-    }
-
-
+    public Vector2 GetInputVector => inputVector;
 
 
     #region Helpers
