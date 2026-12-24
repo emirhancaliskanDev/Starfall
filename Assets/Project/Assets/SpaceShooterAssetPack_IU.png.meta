@@ -232,7 +232,7 @@ TextureImporter:
         height: 16
       alignment: 9
       pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      border: {x: 2, y: 2, z: 2, w: 2}
       customData: 
       outline: []
       physicsShape: []
@@ -267,7 +267,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SpaceShooterAssetPack_IU_2
+      name: SpaceShooterAssetPack_IU_ExitButtonHovered
       rect:
         serializedVersion: 2
         x: 88
@@ -1807,7 +1807,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SpaceShooterAssetPack_IU_72
+      name: SpaceShooterAssetPack_IU_SettingsButtonHover
       rect:
         serializedVersion: 2
         x: 125
@@ -1829,7 +1829,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SpaceShooterAssetPack_IU_73
+      name: SpaceShooterAssetPack_IU_SettingsButton
       rect:
         serializedVersion: 2
         x: 137
@@ -1851,7 +1851,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SpaceShooterAssetPack_IU_74
+      name: SpaceShooterAssetPack_IU_SettingsButtonPressed
       rect:
         serializedVersion: 2
         x: 149
@@ -1939,7 +1939,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SpaceShooterAssetPack_IU_78
+      name: SpaceShooterAssetPack_IU_ExitButton
       rect:
         serializedVersion: 2
         x: 100
@@ -1961,7 +1961,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SpaceShooterAssetPack_IU_79
+      name: SpaceShooterAssetPack_IU_ExitButtonPressed
       rect:
         serializedVersion: 2
         x: 112
@@ -3804,7 +3804,6 @@ TextureImporter:
       SpaceShooterAssetPack_IU_17: 8423314330024886932
       SpaceShooterAssetPack_IU_18: 264499887200112698
       SpaceShooterAssetPack_IU_19: 5717717382307980761
-      SpaceShooterAssetPack_IU_2: 4888668457609010390
       SpaceShooterAssetPack_IU_20: -6873904056710587488
       SpaceShooterAssetPack_IU_21: -2532037538075230654
       SpaceShooterAssetPack_IU_22: 6148453824856114451
@@ -3850,14 +3849,9 @@ TextureImporter:
       SpaceShooterAssetPack_IU_7: 1843883542749878518
       SpaceShooterAssetPack_IU_70: -165718697
       SpaceShooterAssetPack_IU_71: -1551342320
-      SpaceShooterAssetPack_IU_72: 482116035
-      SpaceShooterAssetPack_IU_73: 530387317
-      SpaceShooterAssetPack_IU_74: -283824255
       SpaceShooterAssetPack_IU_75: 1341895380
       SpaceShooterAssetPack_IU_76: -1830067521
       SpaceShooterAssetPack_IU_77: 2078098441
-      SpaceShooterAssetPack_IU_78: -1201307843
-      SpaceShooterAssetPack_IU_79: 417765027
       SpaceShooterAssetPack_IU_8: 5224479735999471245
       SpaceShooterAssetPack_IU_80: 1324961638
       SpaceShooterAssetPack_IU_81: -530327481
@@ -3880,6 +3874,9 @@ TextureImporter:
       SpaceShooterAssetPack_IU_97: 121323373
       SpaceShooterAssetPack_IU_98: 611904887
       SpaceShooterAssetPack_IU_99: 1889990825
+      SpaceShooterAssetPack_IU_ExitButton: -1201307843
+      SpaceShooterAssetPack_IU_ExitButtonHovered: 4888668457609010390
+      SpaceShooterAssetPack_IU_ExitButtonPressed: 417765027
       SpaceShooterAssetPack_IU_Frame1: -3452912944203954355
       SpaceShooterAssetPack_IU_Frame10: 1042507692
       SpaceShooterAssetPack_IU_Frame2: -10448798
@@ -3890,6 +3887,9 @@ TextureImporter:
       SpaceShooterAssetPack_IU_Frame7: 987377575
       SpaceShooterAssetPack_IU_Frame8: 2039771333
       SpaceShooterAssetPack_IU_Frame9: -529993853
+      SpaceShooterAssetPack_IU_SettingsButton: 530387317
+      SpaceShooterAssetPack_IU_SettingsButtonHover: 482116035
+      SpaceShooterAssetPack_IU_SettingsButtonPressed: -283824255
       SpaceShooterAssetPack_IU_StartButton: 155535239
       SpaceShooterAssetPack_IU_StartButtonHover: -110373692
       SpaceShooterAssetPack_IU_StartButtonPress: -924715788
