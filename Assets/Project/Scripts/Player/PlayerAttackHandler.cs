@@ -1,9 +1,12 @@
 using System;
+using Unity.Mathematics;
 using UnityEngine;
 
 public class PlayerAttackHandler : MonoBehaviour
 {
     PlayerInputs playerInputs;
+    [SerializeField]Transform bullet;
+    [SerializeField]Transform bulletPoint;
     void Start()
     {
         playerInputs = GetComponent<PlayerInputs>();
@@ -18,7 +21,7 @@ public class PlayerAttackHandler : MonoBehaviour
 
     private void Attack()
     {
-        print("Attack");
+        Instantiate(bullet,bulletPoint.transform.position,quaternion.identity);
     }
 
     
